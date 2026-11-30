@@ -8,5 +8,5 @@ def resolve_artifact(model, revision=None):
     from huggingface_hub import snapshot_download
     return snapshot_download(str(model), revision=revision, allow_patterns=[
         "backbone/*", "tokenizer/*", "decision_head.safetensors",
-        "openjev_config.json", "calibration.json", "manifest.json", "COMPLETE",
+        "config.json", "openjev_config.json", "calibration.json", "manifest.json", "COMPLETE",
     ])
